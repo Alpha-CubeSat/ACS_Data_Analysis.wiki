@@ -17,5 +17,10 @@ Be sure to type in the correct COM port name. And make sure to close that COM po
 ![image](https://github.com/Alpha-CubeSat/ACS_Data_Analysis/assets/73617223/28535ddf-e77e-4313-abb9-3713da7ef3ae)
 
 For the magnetometer, you will rotate the CubeSat until 3 spheres appear on the animation. Once the "spheres" are sufficiently spherical, you can click the image to stop the data collection. Hard-iron offsets will then be calculated in the next cell.
+<p align="center">
+<img width="500" alt="P2-Schematics" src="https://github.com/Alpha-CubeSat/ACS_Data_Analysis/assets/73617223/f847bec5-037d-48c3-a467-d11f92bb0c58">
+</p>
+![image](https://github.com/Alpha-CubeSat/ACS_Data_Analysis/assets/73617223/f847bec5-037d-48c3-a467-d11f92bb0c58)
 
 For the gyro section, leave the CubeSat stationary on the lab bench, and it will computer the offsets from 0 rad/s.
+![image](https://github.com/Alpha-CubeSat/ACS_Data_Analysis/assets/73617223/9c48e6e8-a338-4378-bca3-d29ba87e8bd2)
